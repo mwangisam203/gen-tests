@@ -63,3 +63,4 @@ and read the remote output before continuing.
 - **Sorting:** Sort records by one field while keeping a predictable tie order.
 - **Recursion:** Use recursion to sum the values in a nested list.
 - **Sets And Tuples:** Find the shared items between two collections.
+- **Paths And Environment:** Build a child path with pathlib and check whether it exists.
