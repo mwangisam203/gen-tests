@@ -40,3 +40,7 @@ before you edit behavior.
 
 When you are ready to share work, push one commit or one small group at a time
 and read the remote output before continuing.
+
+## Small Practice Prompts
+
+- **Numbers:** Add an edge case for averaging an empty collection and explain the chosen behavior.
