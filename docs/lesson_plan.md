@@ -50,3 +50,4 @@ and read the remote output before continuing.
 - **Csv:** Summarize one numeric column while handling a missing value.
 - **Web Parsing:** Extract links from a short HTML snippet and ignore empty targets.
 - **Numpy:** Compare the shape and element-wise sum of two small arrays.
+- **Command Line:** Add a helpful usage message for an invalid command-line option.
