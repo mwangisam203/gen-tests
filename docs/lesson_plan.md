@@ -64,3 +64,4 @@ and read the remote output before continuing.
 - **Recursion:** Use recursion to sum the values in a nested list.
 - **Sets And Tuples:** Find the shared items between two collections.
 - **Paths And Environment:** Build a child path with pathlib and check whether it exists.
+- **Regular Expressions:** Find all whole-number values in a short line of text.
