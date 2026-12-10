@@ -61,3 +61,4 @@ and read the remote output before continuing.
 - **Dataclasses:** Represent a simple book record with a dataclass.
 - **Generators:** Yield items from a sequence one at a time.
 - **Sorting:** Sort records by one field while keeping a predictable tie order.
+- **Recursion:** Use recursion to sum the values in a nested list.
