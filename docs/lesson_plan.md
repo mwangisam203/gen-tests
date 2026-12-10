@@ -53,3 +53,4 @@ and read the remote output before continuing.
 - **Command Line:** Add a helpful usage message for an invalid command-line option.
 - **Booleans:** Express a set of access rules as named boolean checks.
 - **Loops:** Build a running total and stop when a limit is reached.
+- **Dates:** Calculate the number of days between two dates.
