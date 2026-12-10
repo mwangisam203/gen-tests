@@ -47,3 +47,4 @@ and read the remote output before continuing.
 - **Lists:** Write a helper that removes duplicate items while preserving their original order.
 - **Text Cleanup:** Normalize extra spaces in a sentence without changing its words.
 - **File Handling:** Read a small text file and count its non-empty lines.
+- **Csv:** Summarize one numeric column while handling a missing value.
