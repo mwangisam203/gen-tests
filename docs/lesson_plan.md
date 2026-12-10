@@ -45,3 +45,4 @@ and read the remote output before continuing.
 
 - **Numbers:** Add an edge case for averaging an empty collection and explain the chosen behavior.
 - **Lists:** Write a helper that removes duplicate items while preserving their original order.
+- **Text Cleanup:** Normalize extra spaces in a sentence without changing its words.
