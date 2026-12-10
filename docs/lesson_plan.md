@@ -66,3 +66,4 @@ and read the remote output before continuing.
 - **Paths And Environment:** Build a child path with pathlib and check whether it exists.
 - **Regular Expressions:** Find all whole-number values in a short line of text.
 - **Statistics:** Compute a median and describe what happens for an empty input.
+- **Accounts:** Reject a withdrawal that would make an account balance negative.
