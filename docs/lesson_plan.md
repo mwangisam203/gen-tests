@@ -48,3 +48,4 @@ and read the remote output before continuing.
 - **Text Cleanup:** Normalize extra spaces in a sentence without changing its words.
 - **File Handling:** Read a small text file and count its non-empty lines.
 - **Csv:** Summarize one numeric column while handling a missing value.
+- **Web Parsing:** Extract links from a short HTML snippet and ignore empty targets.
