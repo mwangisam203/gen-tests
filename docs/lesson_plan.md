@@ -49,3 +49,4 @@ and read the remote output before continuing.
 - **File Handling:** Read a small text file and count its non-empty lines.
 - **Csv:** Summarize one numeric column while handling a missing value.
 - **Web Parsing:** Extract links from a short HTML snippet and ignore empty targets.
+- **Numpy:** Compare the shape and element-wise sum of two small arrays.
