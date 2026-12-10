@@ -59,3 +59,4 @@ and read the remote output before continuing.
 - **Shopping Carts:** Calculate a cart total after applying a simple discount.
 - **Json:** Round-trip a small dictionary through JSON text.
 - **Dataclasses:** Represent a simple book record with a dataclass.
+- **Generators:** Yield items from a sequence one at a time.
