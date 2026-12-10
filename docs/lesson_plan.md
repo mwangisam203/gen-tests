@@ -56,3 +56,4 @@ and read the remote output before continuing.
 - **Dates:** Calculate the number of days between two dates.
 - **Errors:** Raise a clear error when a required input is missing.
 - **Comprehensions:** Use a comprehension to keep only the words longer than a chosen size.
+- **Shopping Carts:** Calculate a cart total after applying a simple discount.
