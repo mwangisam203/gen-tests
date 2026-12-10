@@ -58,3 +58,4 @@ and read the remote output before continuing.
 - **Comprehensions:** Use a comprehension to keep only the words longer than a chosen size.
 - **Shopping Carts:** Calculate a cart total after applying a simple discount.
 - **Json:** Round-trip a small dictionary through JSON text.
+- **Dataclasses:** Represent a simple book record with a dataclass.
