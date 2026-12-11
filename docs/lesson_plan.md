@@ -78,3 +78,4 @@ and read the remote output before continuing.
 - **Html Entities:** Decode common HTML entities before displaying extracted text.
 - **Array Dimensions:** Reject arrays with incompatible dimensions before combining them.
 - **Cli Defaults:** Choose and document a default value for an optional command-line argument.
+- **Truth Tables:** List the outcomes for a small boolean expression across its input combinations.
