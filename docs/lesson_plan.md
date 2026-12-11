@@ -96,3 +96,4 @@ and read the remote output before continuing.
 - **Account Deposits:** Reject a deposit that is zero or negative.
 - **Temperature Conversion:** Round a converted temperature to a documented number of decimal places.
 - **Grade Boundaries:** Check how a score exactly on a grade boundary is classified.
+- **Quiz Scoring:** Return both the number correct and the total number of questions.
