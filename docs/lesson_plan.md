@@ -75,3 +75,4 @@ and read the remote output before continuing.
 - **Unicode Text:** Count visible characters in a string that contains accented letters.
 - **File Paths:** Return a clear message when a requested input file is absent.
 - **Csv Headers:** Make a column lookup insensitive to capitalization in its header.
+- **Html Entities:** Decode common HTML entities before displaying extracted text.
