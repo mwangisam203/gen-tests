@@ -81,3 +81,4 @@ and read the remote output before continuing.
 - **Truth Tables:** List the outcomes for a small boolean expression across its input combinations.
 - **Loop Counters:** Count matching items without changing the original collection.
 - **Date Ranges:** Include both endpoints when counting days in a date range.
+- **Error Messages:** Include the invalid value in a helpful validation error.
