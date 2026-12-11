@@ -72,3 +72,4 @@ and read the remote output before continuing.
 
 - **Numeric Boundaries:** Compare rounding before and after adding tax to a price.
 - **Stable Deduplication:** Keep the first occurrence of each item and document how equality is checked.
+- **Unicode Text:** Count visible characters in a string that contains accented letters.
