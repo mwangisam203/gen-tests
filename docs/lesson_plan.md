@@ -98,3 +98,4 @@ and read the remote output before continuing.
 - **Grade Boundaries:** Check how a score exactly on a grade boundary is classified.
 - **Quiz Scoring:** Return both the number correct and the total number of questions.
 - **Randomness:** Allow a caller to provide a seed for repeatable random examples.
+- **Search Results:** Return the first matching index and define the result when no match exists.
