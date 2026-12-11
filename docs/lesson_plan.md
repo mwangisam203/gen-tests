@@ -99,3 +99,4 @@ and read the remote output before continuing.
 - **Quiz Scoring:** Return both the number correct and the total number of questions.
 - **Randomness:** Allow a caller to provide a seed for repeatable random examples.
 - **Search Results:** Return the first matching index and define the result when no match exists.
+- **Grid Coordinates:** Validate row and column coordinates before reading a grid cell.
