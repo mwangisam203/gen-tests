@@ -82,3 +82,4 @@ and read the remote output before continuing.
 - **Loop Counters:** Count matching items without changing the original collection.
 - **Date Ranges:** Include both endpoints when counting days in a date range.
 - **Error Messages:** Include the invalid value in a helpful validation error.
+- **Comprehension Readability:** Rewrite a nested comprehension as a loop and compare readability.
