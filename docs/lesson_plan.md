@@ -77,3 +77,4 @@ and read the remote output before continuing.
 - **Csv Headers:** Make a column lookup insensitive to capitalization in its header.
 - **Html Entities:** Decode common HTML entities before displaying extracted text.
 - **Array Dimensions:** Reject arrays with incompatible dimensions before combining them.
+- **Cli Defaults:** Choose and document a default value for an optional command-line argument.
