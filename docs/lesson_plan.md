@@ -92,3 +92,4 @@ and read the remote output before continuing.
 - **Set Membership:** Use set membership to find values missing from a second collection.
 - **Environment Defaults:** Use a fallback when an environment variable is unset or empty.
 - **Regex Anchors:** Match a value only when it occupies an entire input string.
+- **Statistical Outliers:** Compare a mean and median for data containing one unusually large value.
