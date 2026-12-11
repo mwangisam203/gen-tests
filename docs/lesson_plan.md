@@ -86,3 +86,4 @@ and read the remote output before continuing.
 - **Cart Quantities:** Reject a cart line with a zero or negative quantity.
 - **Json Errors:** Handle malformed JSON text with a short, useful error message.
 - **Dataclass Defaults:** Give a record field a safe default value.
+- **Generator Exhaustion:** Show what a generator returns after all yielded items are consumed.
