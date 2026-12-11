@@ -89,3 +89,4 @@ and read the remote output before continuing.
 - **Generator Exhaustion:** Show what a generator returns after all yielded items are consumed.
 - **Sort Keys:** Sort names without treating uppercase and lowercase as different groups.
 - **Recursive Base Cases:** Identify and describe the stopping case in a recursive helper.
+- **Set Membership:** Use set membership to find values missing from a second collection.
