@@ -95,3 +95,4 @@ and read the remote output before continuing.
 - **Statistical Outliers:** Compare a mean and median for data containing one unusually large value.
 - **Account Deposits:** Reject a deposit that is zero or negative.
 - **Temperature Conversion:** Round a converted temperature to a documented number of decimal places.
+- **Grade Boundaries:** Check how a score exactly on a grade boundary is classified.
