@@ -84,3 +84,4 @@ and read the remote output before continuing.
 - **Error Messages:** Include the invalid value in a helpful validation error.
 - **Comprehension Readability:** Rewrite a nested comprehension as a loop and compare readability.
 - **Cart Quantities:** Reject a cart line with a zero or negative quantity.
+- **Json Errors:** Handle malformed JSON text with a short, useful error message.
