@@ -79,3 +79,4 @@ and read the remote output before continuing.
 - **Array Dimensions:** Reject arrays with incompatible dimensions before combining them.
 - **Cli Defaults:** Choose and document a default value for an optional command-line argument.
 - **Truth Tables:** List the outcomes for a small boolean expression across its input combinations.
+- **Loop Counters:** Count matching items without changing the original collection.
