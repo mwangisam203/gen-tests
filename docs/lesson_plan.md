@@ -122,3 +122,4 @@ and read the remote output before continuing.
 - **Encoding:** Read a text fixture with an explicit character encoding.
 - **Line Endings:** Parse the same text correctly with either newline convention.
 - **Csv Spacing:** Remove extra whitespace from CSV headers before matching a column.
+- **Json Types:** Describe how JSON arrays and objects map to Python values.
