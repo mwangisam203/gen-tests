@@ -123,3 +123,4 @@ and read the remote output before continuing.
 - **Line Endings:** Parse the same text correctly with either newline convention.
 - **Csv Spacing:** Remove extra whitespace from CSV headers before matching a column.
 - **Json Types:** Describe how JSON arrays and objects map to Python values.
+- **Date Parsing:** Return a helpful error when a date string does not match its format.
