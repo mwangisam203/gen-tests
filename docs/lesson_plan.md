@@ -116,3 +116,4 @@ and read the remote output before continuing.
 - **Integer Division:** Choose whether a ratio should return an integer or a decimal value.
 - **Rounding Policy:** Document how halfway values are rounded in a money example.
 - **Sorting Ties:** Specify a second sort key so equal primary values have a stable order.
+- **Collection Copies:** Show when making a shallow copy protects a caller's input.
