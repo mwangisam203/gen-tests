@@ -112,3 +112,4 @@ and read the remote output before continuing.
 - **Case Handling:** Normalize case only for comparisons while preserving the original display value.
 - **Duplicate Keys:** Define what happens when parsed records contain the same key twice.
 - **Missing Fields:** Provide a clear result when an expected dictionary field is absent.
+- **Numeric Parsing:** Reject a numeric string that contains trailing non-numeric characters.
