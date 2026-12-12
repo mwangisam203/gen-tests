@@ -106,3 +106,4 @@ and read the remote output before continuing.
 - **Function Names:** Rename a vague helper so its name states the result it returns.
 - **Type Hints:** Add parameter and return annotations to one small utility function.
 - **Docstrings:** Describe a helper's expected input and output in its docstring.
+- **Immutable Inputs:** Confirm that a sorting helper leaves its caller's list unchanged.
