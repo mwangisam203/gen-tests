@@ -118,3 +118,4 @@ and read the remote output before continuing.
 - **Sorting Ties:** Specify a second sort key so equal primary values have a stable order.
 - **Collection Copies:** Show when making a shallow copy protects a caller's input.
 - **Nested Data:** Handle a missing nested dictionary without raising an unclear exception.
+- **Resource Cleanup:** Use a context manager when opening a file in a helper.
