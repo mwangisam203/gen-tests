@@ -129,3 +129,4 @@ and read the remote output before continuing.
 - **Validation Order:** Check cheap input constraints before performing more involved work.
 - **Exception Scope:** Catch only the specific exception a helper knows how to handle.
 - **Return Shapes:** Keep a helper's success and failure return values easy to distinguish.
+- **Constant Values:** Give a repeated threshold a descriptive module-level name.
