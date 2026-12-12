@@ -115,3 +115,4 @@ and read the remote output before continuing.
 - **Numeric Parsing:** Reject a numeric string that contains trailing non-numeric characters.
 - **Integer Division:** Choose whether a ratio should return an integer or a decimal value.
 - **Rounding Policy:** Document how halfway values are rounded in a money example.
+- **Sorting Ties:** Specify a second sort key so equal primary values have a stable order.
