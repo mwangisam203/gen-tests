@@ -100,3 +100,7 @@ and read the remote output before continuing.
 - **Randomness:** Allow a caller to provide a seed for repeatable random examples.
 - **Search Results:** Return the first matching index and define the result when no match exists.
 - **Grid Coordinates:** Validate row and column coordinates before reading a grid cell.
+
+## Quick Review Checks
+
+- **Function Names:** Rename a vague helper so its name states the result it returns.
