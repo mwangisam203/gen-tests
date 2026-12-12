@@ -121,3 +121,4 @@ and read the remote output before continuing.
 - **Resource Cleanup:** Use a context manager when opening a file in a helper.
 - **Encoding:** Read a text fixture with an explicit character encoding.
 - **Line Endings:** Parse the same text correctly with either newline convention.
+- **Csv Spacing:** Remove extra whitespace from CSV headers before matching a column.
