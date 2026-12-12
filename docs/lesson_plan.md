@@ -127,3 +127,4 @@ and read the remote output before continuing.
 - **Timezone Awareness:** Keep timezone-aware and naive datetime values from being mixed.
 - **Regex Groups:** Use a named group to make one parsed field easier to understand.
 - **Validation Order:** Check cheap input constraints before performing more involved work.
+- **Exception Scope:** Catch only the specific exception a helper knows how to handle.
