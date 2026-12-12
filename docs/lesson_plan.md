@@ -120,3 +120,4 @@ and read the remote output before continuing.
 - **Nested Data:** Handle a missing nested dictionary without raising an unclear exception.
 - **Resource Cleanup:** Use a context manager when opening a file in a helper.
 - **Encoding:** Read a text fixture with an explicit character encoding.
+- **Line Endings:** Parse the same text correctly with either newline convention.
