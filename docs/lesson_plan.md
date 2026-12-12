@@ -107,3 +107,4 @@ and read the remote output before continuing.
 - **Type Hints:** Add parameter and return annotations to one small utility function.
 - **Docstrings:** Describe a helper's expected input and output in its docstring.
 - **Immutable Inputs:** Confirm that a sorting helper leaves its caller's list unchanged.
+- **Empty Strings:** Decide how a text parser should handle an empty string.
