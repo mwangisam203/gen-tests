@@ -110,3 +110,4 @@ and read the remote output before continuing.
 - **Empty Strings:** Decide how a text parser should handle an empty string.
 - **Whitespace:** Trim a value at the input boundary and keep internal spacing intact.
 - **Case Handling:** Normalize case only for comparisons while preserving the original display value.
+- **Duplicate Keys:** Define what happens when parsed records contain the same key twice.
