@@ -104,3 +104,4 @@ and read the remote output before continuing.
 ## Quick Review Checks
 
 - **Function Names:** Rename a vague helper so its name states the result it returns.
+- **Type Hints:** Add parameter and return annotations to one small utility function.
