@@ -126,3 +126,4 @@ and read the remote output before continuing.
 - **Date Parsing:** Return a helpful error when a date string does not match its format.
 - **Timezone Awareness:** Keep timezone-aware and naive datetime values from being mixed.
 - **Regex Groups:** Use a named group to make one parsed field easier to understand.
+- **Validation Order:** Check cheap input constraints before performing more involved work.
