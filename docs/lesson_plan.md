@@ -113,3 +113,4 @@ and read the remote output before continuing.
 - **Duplicate Keys:** Define what happens when parsed records contain the same key twice.
 - **Missing Fields:** Provide a clear result when an expected dictionary field is absent.
 - **Numeric Parsing:** Reject a numeric string that contains trailing non-numeric characters.
+- **Integer Division:** Choose whether a ratio should return an integer or a decimal value.
