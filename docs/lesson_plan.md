@@ -131,3 +131,4 @@ and read the remote output before continuing.
 - **Return Shapes:** Keep a helper's success and failure return values easy to distinguish.
 - **Constant Values:** Give a repeated threshold a descriptive module-level name.
 - **Small Functions:** Extract one well-named step from a function that handles two tasks.
+- **Example Output:** Add a short example showing the output of a command-line lesson.
