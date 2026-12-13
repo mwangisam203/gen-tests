@@ -31,3 +31,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Sum A List:** `total = sum([2, 3, 4])`
 - **Find A Minimum:** `smallest = min([8, 3, 5])`
 - **Sort A List:** `ordered = sorted([3, 1, 2])`
+- **Define A Function:** `def square(number): return number * number`
