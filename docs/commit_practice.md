@@ -7,3 +7,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Integer Value:** `age = 12`
 - **Decimal Value:** `price = 4.5`
 - **Addition:** `total = 2 + 3`
+- **Subtraction:** `difference = 8 - 3`
