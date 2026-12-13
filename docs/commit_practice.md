@@ -24,3 +24,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Dictionary Lookup:** `person_name = person["name"]`
 - **Safe Dictionary Lookup:** `nickname = person.get("nickname", "none")`
 - **Boolean Value:** `is_ready = True`
+- **Comparison:** `is_adult = age >= 18`
