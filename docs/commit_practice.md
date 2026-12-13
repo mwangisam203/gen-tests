@@ -19,3 +19,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **List Indexing:** `first_color = colors[0]`
 - **List Append:** `colors.append("green")`
 - **Tuple Creation:** `point = (3, 4)`
+- **Set Creation:** `unique_numbers = {1, 2, 3}`
