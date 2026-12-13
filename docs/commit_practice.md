@@ -6,3 +6,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Variable Assignment:** `name = "Ada"`
 - **Integer Value:** `age = 12`
 - **Decimal Value:** `price = 4.5`
+- **Addition:** `total = 2 + 3`
