@@ -11,3 +11,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Multiplication:** `area = 4 * 5`
 - **Division:** `half = 10 / 2`
 - **Remainder:** `remainder = 10 % 3`
+- **Power Operator:** `square = 4 ** 2`
