@@ -20,3 +20,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **List Append:** `colors.append("green")`
 - **Tuple Creation:** `point = (3, 4)`
 - **Set Creation:** `unique_numbers = {1, 2, 3}`
+- **Dictionary Creation:** `person = {"name": "Ada", "age": 12}`
