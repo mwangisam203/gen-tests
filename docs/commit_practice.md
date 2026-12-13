@@ -9,3 +9,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Addition:** `total = 2 + 3`
 - **Subtraction:** `difference = 8 - 3`
 - **Multiplication:** `area = 4 * 5`
+- **Division:** `half = 10 / 2`
