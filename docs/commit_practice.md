@@ -14,3 +14,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Power Operator:** `square = 4 ** 2`
 - **String Joining:** `full_name = "Ada" + " Lovelace"`
 - **Formatted String:** `message = f"Hello, {name}!"`
+- **String Length:** `letter_count = len("Python")`
