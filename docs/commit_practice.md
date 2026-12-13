@@ -34,3 +34,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Define A Function:** `def square(number): return number * number`
 - **Call A Function:** `answer = square(5)`
 - **Check Even Numbers:** `is_even = number % 2 == 0`
+- **Trim Whitespace:** `clean_name = " Ada ".strip()`
