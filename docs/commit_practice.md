@@ -5,3 +5,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Greeting Print:** `print("Hello, world!")`
 - **Variable Assignment:** `name = "Ada"`
 - **Integer Value:** `age = 12`
+- **Decimal Value:** `price = 4.5`
