@@ -32,3 +32,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Find A Minimum:** `smallest = min([8, 3, 5])`
 - **Sort A List:** `ordered = sorted([3, 1, 2])`
 - **Define A Function:** `def square(number): return number * number`
+- **Call A Function:** `answer = square(5)`
