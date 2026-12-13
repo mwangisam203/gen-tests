@@ -27,3 +27,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Comparison:** `is_adult = age >= 18`
 - **Conditional Expression:** `label = "adult" if is_adult else "child"`
 - **Range Loop:** `for number in range(3): print(number)`
+- **List Comprehension:** `doubles = [number * 2 for number in range(4)]`
