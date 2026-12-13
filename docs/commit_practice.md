@@ -16,3 +16,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Formatted String:** `message = f"Hello, {name}!"`
 - **String Length:** `letter_count = len("Python")`
 - **List Creation:** `colors = ["red", "blue"]`
+- **List Indexing:** `first_color = colors[0]`
