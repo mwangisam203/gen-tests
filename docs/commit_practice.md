@@ -29,3 +29,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Range Loop:** `for number in range(3): print(number)`
 - **List Comprehension:** `doubles = [number * 2 for number in range(4)]`
 - **Sum A List:** `total = sum([2, 3, 4])`
+- **Find A Minimum:** `smallest = min([8, 3, 5])`
