@@ -17,3 +17,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **String Length:** `letter_count = len("Python")`
 - **List Creation:** `colors = ["red", "blue"]`
 - **List Indexing:** `first_color = colors[0]`
+- **List Append:** `colors.append("green")`
