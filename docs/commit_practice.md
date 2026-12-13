@@ -25,3 +25,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Safe Dictionary Lookup:** `nickname = person.get("nickname", "none")`
 - **Boolean Value:** `is_ready = True`
 - **Comparison:** `is_adult = age >= 18`
+- **Conditional Expression:** `label = "adult" if is_adult else "child"`
