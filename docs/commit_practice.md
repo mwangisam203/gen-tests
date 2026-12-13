@@ -1,0 +1,5 @@
+# Python Commit Practice
+
+Each small example is one step in a beginner-friendly commit history.
+
+- **Greeting Print:** `print("Hello, world!")`
