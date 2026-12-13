@@ -33,3 +33,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Sort A List:** `ordered = sorted([3, 1, 2])`
 - **Define A Function:** `def square(number): return number * number`
 - **Call A Function:** `answer = square(5)`
+- **Check Even Numbers:** `is_even = number % 2 == 0`
