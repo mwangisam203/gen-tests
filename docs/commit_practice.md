@@ -13,3 +13,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Remainder:** `remainder = 10 % 3`
 - **Power Operator:** `square = 4 ** 2`
 - **String Joining:** `full_name = "Ada" + " Lovelace"`
+- **Formatted String:** `message = f"Hello, {name}!"`
