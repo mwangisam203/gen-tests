@@ -47,3 +47,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **All Match:** `all_positive = all(n > 0 for n in [1, 2, 3])`
 - **Prefix Check:** `is_python = "Python basics".startswith("Python")`
 - **Replace Text:** `greeting = "hello there".replace("there", "world")`
+- **Round A Decimal:** `rounded = round(3.14159, 2)`
