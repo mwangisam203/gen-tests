@@ -48,3 +48,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Prefix Check:** `is_python = "Python basics".startswith("Python")`
 - **Replace Text:** `greeting = "hello there".replace("there", "world")`
 - **Round A Decimal:** `rounded = round(3.14159, 2)`
+- **Absolute Value:** `distance = abs(-7)`
