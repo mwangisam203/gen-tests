@@ -44,3 +44,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Dictionary Comprehension:** `square_map = {n: n * n for n in range(3)}`
 - **Filter With Comprehension:** `evens = [n for n in range(6) if n % 2 == 0]`
 - **Any Match:** `has_even = any(n % 2 == 0 for n in [1, 3, 4])`
+- **All Match:** `all_positive = all(n > 0 for n in [1, 2, 3])`
