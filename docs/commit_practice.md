@@ -42,3 +42,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Combine Lists With Zip:** `pairs = list(zip([1, 2], ["one", "two"]))`
 - **Set Comprehension:** `squares = {number * number for number in range(4)}`
 - **Dictionary Comprehension:** `square_map = {n: n * n for n in range(3)}`
+- **Filter With Comprehension:** `evens = [n for n in range(6) if n % 2 == 0]`
