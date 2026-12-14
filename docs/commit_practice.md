@@ -39,3 +39,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Join Words:** `sentence = " ".join(words)`
 - **Dictionary Update:** `person["city"] = "London"`
 - **Enumerate Values:** `for index, value in enumerate(["a", "b"]): print(index, value)`
+- **Combine Lists With Zip:** `pairs = list(zip([1, 2], ["one", "two"]))`
