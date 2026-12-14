@@ -46,3 +46,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Any Match:** `has_even = any(n % 2 == 0 for n in [1, 3, 4])`
 - **All Match:** `all_positive = all(n > 0 for n in [1, 2, 3])`
 - **Prefix Check:** `is_python = "Python basics".startswith("Python")`
+- **Replace Text:** `greeting = "hello there".replace("there", "world")`
