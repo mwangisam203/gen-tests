@@ -38,3 +38,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Split Words:** `words = "learn Python".split()`
 - **Join Words:** `sentence = " ".join(words)`
 - **Dictionary Update:** `person["city"] = "London"`
+- **Enumerate Values:** `for index, value in enumerate(["a", "b"]): print(index, value)`
