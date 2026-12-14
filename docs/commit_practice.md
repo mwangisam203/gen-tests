@@ -37,3 +37,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Trim Whitespace:** `clean_name = " Ada ".strip()`
 - **Split Words:** `words = "learn Python".split()`
 - **Join Words:** `sentence = " ".join(words)`
+- **Dictionary Update:** `person["city"] = "London"`
