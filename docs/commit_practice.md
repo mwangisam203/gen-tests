@@ -56,3 +56,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **List Remove:** `colors = ["red", "blue"]; colors.remove("blue")`
 - **List Pop:** `colors = ["red", "blue"]; last_color = colors.pop()`
 - **List Extend:** `colors = ["red"]; colors.extend(["green", "yellow"])`
+- **Reverse A List:** `backwards = list(reversed([1, 2, 3]))`
