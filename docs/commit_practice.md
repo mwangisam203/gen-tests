@@ -81,3 +81,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Return A Value:** `def double(number): return number * 2`
 - **Keyword Argument:** `def greet(name): return f"Hello, {name}!"; message = greet(name="Ada")`
 - **Variable Positional Arguments:** `def add_all(*numbers): return sum(numbers)`
+- **Lambda Function:** `double = lambda number: number * 2`
