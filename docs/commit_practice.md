@@ -72,3 +72,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Find Text:** `position = "learn Python".find("Python")`
 - **Convert To Integer:** `count = int("12")`
 - **Convert To Float:** `measurement = float("3.5")`
+- **Convert To String:** `label = str(42)`
