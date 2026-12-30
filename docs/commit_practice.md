@@ -86,3 +86,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Raise An Error:** `raise ValueError("number must be positive")`
 - **Check A Type:** `is_text = isinstance("hello", str)`
 - **Sort With A Key:** `names = sorted(["Ada", "grace"], key=str.lower)`
+- **Merge Dictionaries:** `combined = {**{"a": 1}, **{"b": 2}}`
