@@ -53,3 +53,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Membership Test:** `has_blue = "blue" in ["red", "blue"]`
 - **List Length:** `item_count = len(["pen", "book"])`
 - **List Insert:** `colors = ["red", "blue"]; colors.insert(1, "green")`
+- **List Remove:** `colors = ["red", "blue"]; colors.remove("blue")`
