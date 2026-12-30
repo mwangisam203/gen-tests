@@ -77,3 +77,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Range With A Step:** `even_numbers = list(range(0, 8, 2))`
 - **Break From A Loop:** `for number in range(5): break`
 - **Continue A Loop:** `for number in range(5): continue`
+- **While Loop:** `while count < 3: count += 1`
