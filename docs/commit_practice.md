@@ -52,3 +52,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Default Function Argument:** `def greet(name="friend"): return f"Hello, {name}!"`
 - **Membership Test:** `has_blue = "blue" in ["red", "blue"]`
 - **List Length:** `item_count = len(["pen", "book"])`
+- **List Insert:** `colors = ["red", "blue"]; colors.insert(1, "green")`
