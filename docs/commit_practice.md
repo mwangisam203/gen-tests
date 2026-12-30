@@ -70,3 +70,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Title Case Text:** `title = "python basics".title()`
 - **Partition Text:** `left, separator, right = "name=value".partition("=")`
 - **Find Text:** `position = "learn Python".find("Python")`
+- **Convert To Integer:** `count = int("12")`
