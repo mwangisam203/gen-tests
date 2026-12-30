@@ -76,3 +76,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Convert To Boolean:** `is_nonempty = bool("hello")`
 - **Range With A Step:** `even_numbers = list(range(0, 8, 2))`
 - **Break From A Loop:** `for number in range(5): break`
+- **Continue A Loop:** `for number in range(5): continue`
