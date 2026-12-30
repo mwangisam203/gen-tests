@@ -84,3 +84,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Lambda Function:** `double = lambda number: number * 2`
 - **Validate Before Converting:** `number = int(text) if text.isdigit() else 0`
 - **Raise An Error:** `raise ValueError("number must be positive")`
+- **Check A Type:** `is_text = isinstance("hello", str)`
