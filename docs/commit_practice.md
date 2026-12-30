@@ -85,3 +85,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Validate Before Converting:** `number = int(text) if text.isdigit() else 0`
 - **Raise An Error:** `raise ValueError("number must be positive")`
 - **Check A Type:** `is_text = isinstance("hello", str)`
+- **Sort With A Key:** `names = sorted(["Ada", "grace"], key=str.lower)`
