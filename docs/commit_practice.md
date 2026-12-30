@@ -59,3 +59,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Reverse A List:** `backwards = list(reversed([1, 2, 3]))`
 - **Tuple Unpacking:** `x_coordinate, y_coordinate = (3, 4)`
 - **Dictionary Keys:** `person = {"name": "Ada", "age": 12}; fields = list(person.keys())`
+- **Dictionary Values:** `person = {"name": "Ada", "age": 12}; values = list(person.values())`
