@@ -50,3 +50,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Round A Decimal:** `rounded = round(3.14159, 2)`
 - **Absolute Value:** `distance = abs(-7)`
 - **Default Function Argument:** `def greet(name="friend"): return f"Hello, {name}!"`
+- **Membership Test:** `has_blue = "blue" in ["red", "blue"]`
