@@ -80,3 +80,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **While Loop:** `while count < 3: count += 1`
 - **Return A Value:** `def double(number): return number * 2`
 - **Keyword Argument:** `def greet(name): return f"Hello, {name}!"; message = greet(name="Ada")`
+- **Variable Positional Arguments:** `def add_all(*numbers): return sum(numbers)`
