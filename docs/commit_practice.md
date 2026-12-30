@@ -78,3 +78,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Break From A Loop:** `for number in range(5): break`
 - **Continue A Loop:** `for number in range(5): continue`
 - **While Loop:** `while count < 3: count += 1`
+- **Return A Value:** `def double(number): return number * 2`
