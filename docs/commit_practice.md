@@ -66,3 +66,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Set Union:** `all_numbers = {1, 2} | {2, 3}`
 - **Set Intersection:** `shared_numbers = {1, 2} & {2, 3}`
 - **Lowercase Text:** `lower_name = "ADA".lower()`
+- **Uppercase Text:** `upper_name = "ada".upper()`
