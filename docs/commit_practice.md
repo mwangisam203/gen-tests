@@ -55,3 +55,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **List Insert:** `colors = ["red", "blue"]; colors.insert(1, "green")`
 - **List Remove:** `colors = ["red", "blue"]; colors.remove("blue")`
 - **List Pop:** `colors = ["red", "blue"]; last_color = colors.pop()`
+- **List Extend:** `colors = ["red"]; colors.extend(["green", "yellow"])`
