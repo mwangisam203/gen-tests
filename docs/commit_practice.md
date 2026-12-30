@@ -68,3 +68,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Lowercase Text:** `lower_name = "ADA".lower()`
 - **Uppercase Text:** `upper_name = "ada".upper()`
 - **Title Case Text:** `title = "python basics".title()`
+- **Partition Text:** `left, separator, right = "name=value".partition("=")`
