@@ -61,3 +61,4 @@ Each small example is one step in a beginner-friendly commit history.
 - **Dictionary Keys:** `person = {"name": "Ada", "age": 12}; fields = list(person.keys())`
 - **Dictionary Values:** `person = {"name": "Ada", "age": 12}; values = list(person.values())`
 - **Dictionary Items:** `person = {"name": "Ada", "age": 12}; entries = list(person.items())`
+- **Dictionary Deletion:** `person = {"name": "Ada", "age": 12}; person.pop("age")`
